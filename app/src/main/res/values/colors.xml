@@ -1,0 +1,22 @@
+<resources>
+    <color name="amoled_black">#000000</color>
+    <color name="surface_elevated">#121214</color>
+    <color name="surface_card">#0D0D0F</color>
+    <color name="pill_bg">#E6111113</color>
+    <color name="pill_stroke">#2EFFFFFF</color>
+    <color name="tool_active_bg">#333B82F6</color>
+    <color name="accent">#60A5FA</color>
+    <color name="accent_strong">#3B82F6</color>
+    <color name="ink_white">#F4F4F5</color>
+    <color name="ink_black">#18181B</color>
+    <color name="ink_blue">#60A5FA</color>
+    <color name="ink_red">#F87171</color>
+    <color name="ink_green">#4ADE80</color>
+    <color name="ink_amber">#FBBF24</color>
+    <color name="ink_purple">#C084FC</color>
+    <color name="text_primary">#F4F4F5</color>
+    <color name="text_muted">#71717A</color>
+    <color name="grid_dot">#26FFFFFF</color>
+    <color name="grid_line">#1EFFFFFF</color>
+    <color name="cornell_margin">#33F87171</color>
+</resources>
